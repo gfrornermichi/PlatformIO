@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "lampe",
+			"path": "../lampe"
+		},
+		{
+			"name": "serial:/COM11",
+			"uri": "serial://com11/"
+		},
+		{
+			"name": "Lilygo-LargeScreen",
+			"path": "../../OneDrive/Dokumente/PlatformIO/Projects/Lilygo-LargeScreen"
+		},
+		{
+			"name": "Test",
+			"path": "../../OneDrive/Dokumente/PlatformIO/Projects/Test"
+		}
+	],
+	"settings": {}
+}
